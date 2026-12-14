@@ -1,0 +1,18 @@
+{
+  "name": "Happy 19th Birthday, Jyooo",
+  "short_name": "For Jyooo ✨",
+  "description": "A bespoke 19th birthday gift for Jyooo, from Mrudula.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#160b24",
+  "theme_color": "#160b24",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
